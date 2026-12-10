@@ -12,10 +12,10 @@ Aplikasi web pencatat keuangan untuk mahasiswa. Dibuat untuk tugas mata kuliah C
 - Mode terang dan gelap
 
 ## Teknologi
-HTML, CSS, dan JavaScript (satu file `index.html`). Data disimpan di localStorage browser.
+HTML, CSS, dan JavaScript (satu file `index.html`), Supabase (Auth dan PostgreSQL), Vercel, GitHub. Login dan database cloud memakai Supabase (PostgreSQL) dengan Row Level Security.
 
 ## Deployment
 Di-deploy ke Vercel dari repositori GitHub ini. Setiap push ke branch `main` memicu deploy ulang otomatis.
 
 ## Pengembangan lanjutan
-Login dan database cloud (Supabase), serta pengenalan transaksi memakai AI.
+Pengenalan transaksi memakai AI lewat backend serverless, laporan bulanan, dan notifikasi.
